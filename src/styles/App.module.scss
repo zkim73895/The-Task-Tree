@@ -1,0 +1,111 @@
+:root {
+  --bg-primary: #fff;
+  --text-primary: #222;
+  --input-border: #ccc;
+  --placeholder: #999;
+  --hover-bg: #f0f0f0;
+  --selected-bg: #dbe9ff;
+  --icon-color: #666;
+  --btn-add-bg: #a2d2ff;
+  --btn-add-color: #0a5ab8;
+  --btn-add-hover-bg: #7bb1f7;
+  --btn-del-bg: #ff6b6b;
+  --btn-del-color: white;
+  --btn-del-hover-bg: #e04848;
+}
+
+.dark {
+  --bg-primary: #222;
+  --text-primary: #eee;
+  --input-border: #555;
+  --placeholder: #999;
+  --hover-bg: #333;
+  --selected-bg: #3a66b0;
+  --icon-color: #ccc;
+  --btn-add-bg: #3c6ee0;
+  --btn-add-color: #dce7ff;
+  --btn-add-hover-bg: #3056b9;
+  --btn-del-bg: #d15050;
+  --btn-del-color: #fff5f5;
+  --btn-del-hover-bg: #b44040;
+}
+
+// Global styles for body to remove white borders
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-primary);
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.treeContainer {
+  width: 320px;
+  border-right: 1px solid var(--input-border);
+  padding: 16px 12px;
+  overflow-y: auto;
+  background: var(--bg-primary);
+}
+
+.detailsContainer {
+  flex-grow: 1;
+  padding: 20px 24px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.themeSwitcher {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: var(--icon-color);
+  user-select: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: var(--btn-add-bg);
+  }
+}
+
+.searchContainer {
+  margin-bottom: 16px;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+  
+  &:focus {
+    outline: none;
+    border-color: var(--btn-add-bg);
+  }
+  
+  &::placeholder {
+    color: var(--placeholder);
+  }
+}

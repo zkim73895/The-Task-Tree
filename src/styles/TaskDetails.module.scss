@@ -1,0 +1,33 @@
+.details {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+
+  .titleInput {
+    font-size: 20px;
+    font-weight: 600;
+    padding: 8px 12px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border: 1px solid var(--input-border);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  .textArea {
+    flex-grow: 1;
+    resize: none;
+    font-size: 16px;
+    line-height: 1.4;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid var(--input-border);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  .titleInput::placeholder,
+  .textArea::placeholder {
+    color: var(--placeholder);
+  }
+}

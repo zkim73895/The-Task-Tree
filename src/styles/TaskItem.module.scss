@@ -1,0 +1,119 @@
+.taskRow {
+  display: flex;
+  align-items: center;
+  padding: 8px 4px;
+  margin: 2px 0;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: var(--hover-bg);
+  }
+
+  &.selected {
+    background-color: var(--selected-bg);
+  }
+}
+
+.title {
+  flex-grow: 1;
+  margin: 0 8px;
+  font-size: 18px; /* Increased from default size */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Changed font family */
+  line-height: 1.4;
+  cursor: pointer;
+  user-select: none;
+  
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.collapseBtn {
+  background: none;
+  border: none;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  margin-right: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--icon-color);
+  user-select: none;
+
+  &:hover {
+    color: var(--btn-add-bg);
+  }
+}
+
+.checkbox {
+  margin: 0 8px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  
+  &:checked {
+    accent-color: var(--btn-add-bg);
+  }
+}
+
+.addBtn {
+  background: var(--btn-add-bg);
+  color: var(--btn-add-color);
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: var(--btn-add-hover-bg);
+  }
+}
+
+.deleteBtn {
+  background: var(--btn-del-bg);
+  color: var(--btn-del-color);
+  border: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  margin: 0 4px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: var(--btn-del-hover-bg);
+  }
+}
+
+.editTitleInput {
+  flex-grow: 1;
+  margin: 0 8px;
+  font-size: 18px; /* Increased to match title size */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Consistent font family */
+  padding: 4px 8px;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  
+  &:focus {
+    outline: none;
+    border-color: var(--btn-add-bg);
+  }
+}
